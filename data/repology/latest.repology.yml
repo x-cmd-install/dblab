@@ -1,3 +1,14 @@
+- repo: nix_stable_26_05
+  srcname: dblab
+  visiblename: dblab
+  version: 0.39.0
+  origversion: null
+  status: outdated
+  summary: Database client every command line junkie deserves
+  maintainers:
+    - iamanaws@httpd.dev
+  licenses:
+    - MIT
 - repo: aur
   srcname: dblab
   binname: dblab
@@ -93,17 +104,6 @@
   summary: Database client every command line junkie deserves
   maintainers:
     - 7rat13@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: dblab
-  visiblename: dblab
-  version: 0.39.0
-  origversion: null
-  status: outdated
-  summary: Database client every command line junkie deserves
-  maintainers:
-    - iamanaws@httpd.dev
   licenses:
     - MIT
 - repo: nix_unstable
