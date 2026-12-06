@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 3 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-06 | 7 | 11 | 3 | 1 | 1 | 11 |
-| 90d | 2026-09-06 | 10 | 13 | 4 | 1 | 1 | 15 |
-| last180d | 2026-06-08 | 28 | 44 | 4 | 13 | 8 | 44 |
-| 360d | 2025-12-10 | 38 | 64 | 4 | 16 | 8 | 63 |
-| last720d | 2024-12-15 | 46 | 94 | 4 | 28 | 8 | 88 |
+| 30d | 2026-11-06 | 2 | 3 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-07 | 7 | 11 | 3 | 1 | 1 | 11 |
+| 90d | 2026-09-07 | 10 | 13 | 4 | 1 | 1 | 15 |
+| last180d | 2026-06-09 | 28 | 44 | 4 | 13 | 8 | 44 |
+| 360d | 2025-12-11 | 38 | 64 | 4 | 16 | 8 | 63 |
+| last720d | 2024-12-16 | 46 | 94 | 4 | 28 | 8 | 88 |
 
 ## Release assets
 
@@ -76,15 +76,6 @@ Lowest-scoring checks:
 | [dblab_0.55.3_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_linux_arm64.tar.gz) | 11.8 MiB | `native/linux/arm64` |
 | [dblab_0.55.3_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_windows_amd64.tar.gz) | 12.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/dblab). **2** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.55.3` | ✅ latest |
-| Nix unstable | `0.55.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dblab` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +85,4 @@ Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:05:03Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:57:30Z._
