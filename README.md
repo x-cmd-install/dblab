@@ -14,11 +14,11 @@ x install dblab
 
 ## Code insight
 
-Total: **10,152** lines of code across **51** files in the top 5 languages.
+Total: **10,164** lines of code across **51** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 9,886 | 696 | 1,570 | 45 |
+| Go | 9,898 | 696 | 1,572 | 45 |
 | Yaml | 124 | 0 | 8 | 3 |
 | Makefile | 118 | 35 | 35 | 1 |
 | Sh | 20 | 6 | 5 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.55.3` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-11
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,255 · **Forks**: 92 · **Open issues**: 93 · **Contributors**: 18
+- **Stars**: 3,256 · **Forks**: 93 · **Open issues**: 93 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 276 · **Open PRs**: 4 · **Closed issues**: 85 · **Open issues**: 8 · **Commits**: 511
+- **Releases**: 101 · **Merged PRs**: 277 · **Open PRs**: 6 · **Closed issues**: 85 · **Open issues**: 8 · **Commits**: 512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 2 | 0 | 1 | 0 | 2 |
-| last60d | 2026-10-11 | 6 | 8 | 2 | 1 | 1 | 8 |
-| 90d | 2026-09-11 | 9 | 13 | 4 | 1 | 1 | 13 |
-| last180d | 2026-06-13 | 27 | 43 | 4 | 13 | 8 | 43 |
-| 360d | 2025-12-15 | 38 | 64 | 4 | 16 | 8 | 63 |
-| last720d | 2024-12-20 | 46 | 93 | 4 | 28 | 8 | 88 |
+| 30d | 2026-11-12 | 1 | 3 | 2 | 1 | 0 | 3 |
+| last60d | 2026-10-13 | 6 | 9 | 4 | 1 | 1 | 9 |
+| 90d | 2026-09-13 | 9 | 14 | 6 | 1 | 1 | 14 |
+| last180d | 2026-06-15 | 27 | 44 | 6 | 13 | 8 | 44 |
+| 360d | 2025-12-17 | 38 | 65 | 6 | 16 | 8 | 64 |
+| last720d | 2024-12-22 | 46 | 94 | 6 | 28 | 8 | 89 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:42:11Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:08Z._
