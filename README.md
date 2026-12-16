@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 3 | 2 | 1 | 0 | 3 |
-| last60d | 2026-10-16 | 5 | 8 | 4 | 1 | 1 | 8 |
-| 90d | 2026-09-16 | 9 | 14 | 6 | 1 | 1 | 14 |
-| last180d | 2026-06-18 | 27 | 44 | 6 | 13 | 8 | 43 |
-| 360d | 2025-12-20 | 38 | 65 | 6 | 16 | 8 | 64 |
-| last720d | 2024-12-25 | 46 | 94 | 6 | 28 | 8 | 89 |
+| 30d | 2026-11-16 | 1 | 3 | 2 | 1 | 0 | 3 |
+| last60d | 2026-10-17 | 5 | 8 | 4 | 1 | 1 | 8 |
+| 90d | 2026-09-17 | 9 | 14 | 6 | 1 | 1 | 14 |
+| last180d | 2026-06-19 | 27 | 44 | 6 | 13 | 8 | 43 |
+| 360d | 2025-12-21 | 38 | 65 | 6 | 16 | 8 | 64 |
+| last720d | 2024-12-26 | 46 | 94 | 6 | 28 | 8 | 89 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:50:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:55:32Z._
