@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,260 · **Forks**: 93 · **Open issues**: 93 · **Contributors**: 19
+- **Stars**: 3,259 · **Forks**: 93 · **Open issues**: 93 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 3 | 2 | 1 | 0 | 3 |
-| last60d | 2026-10-19 | 5 | 7 | 4 | 1 | 1 | 8 |
-| 90d | 2026-09-19 | 9 | 14 | 6 | 1 | 1 | 14 |
-| last180d | 2026-06-21 | 27 | 44 | 6 | 13 | 8 | 43 |
-| 360d | 2025-12-23 | 38 | 65 | 6 | 16 | 8 | 64 |
-| last720d | 2024-12-28 | 46 | 94 | 6 | 28 | 8 | 89 |
+| 30d | 2026-11-19 | 1 | 3 | 2 | 1 | 0 | 3 |
+| last60d | 2026-10-20 | 5 | 7 | 3 | 1 | 1 | 8 |
+| 90d | 2026-09-20 | 9 | 14 | 6 | 1 | 1 | 14 |
+| last180d | 2026-06-22 | 25 | 44 | 6 | 13 | 8 | 43 |
+| 360d | 2025-12-24 | 38 | 65 | 6 | 16 | 8 | 64 |
+| last720d | 2024-12-29 | 46 | 94 | 6 | 28 | 8 | 89 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:36:00Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:26:33Z._
