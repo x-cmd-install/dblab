@@ -41,9 +41,9 @@
   srcname: databases/dblab
   binname: dblab
   visiblename: dblab
-  version: 0.55.2
+  version: 0.55.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Interactive client for PostgreSQL and MySQL
   maintainers:
     - herbygillot@github
