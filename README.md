@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,272 · **Forks**: 93 · **Open issues**: 94 · **Contributors**: 20
+- **Stars**: 3,273 · **Forks**: 93 · **Open issues**: 94 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 4 | 1 | 1 | 1 | 4 |
-| last60d | 2026-10-26 | 4 | 7 | 2 | 1 | 1 | 7 |
-| 90d | 2026-09-26 | 8 | 14 | 5 | 1 | 2 | 14 |
-| last180d | 2026-06-28 | 25 | 45 | 5 | 13 | 9 | 44 |
-| 360d | 2025-12-30 | 38 | 66 | 5 | 16 | 9 | 65 |
-| last720d | 2025-01-04 | 46 | 95 | 5 | 28 | 9 | 90 |
+| 30d | 2026-11-26 | 1 | 4 | 1 | 1 | 1 | 4 |
+| last60d | 2026-10-27 | 4 | 7 | 2 | 1 | 1 | 7 |
+| 90d | 2026-09-27 | 8 | 14 | 5 | 1 | 2 | 14 |
+| last180d | 2026-06-29 | 25 | 45 | 5 | 13 | 9 | 44 |
+| 360d | 2025-12-31 | 38 | 66 | 5 | 16 | 9 | 65 |
+| last720d | 2025-01-05 | 46 | 95 | 5 | 28 | 9 | 90 |
 
 ## Release assets
 
@@ -76,6 +76,15 @@ Lowest-scoring checks:
 | [dblab_0.55.3_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_linux_arm64.tar.gz) | 11.8 MiB | `native/linux/arm64` |
 | [dblab_0.55.3_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_windows_amd64.tar.gz) | 12.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/dblab). **5** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.55.3` | ✅ latest |
+| Nix unstable | `0.55.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dblab` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +94,4 @@ Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:24:25Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:12:19Z._
