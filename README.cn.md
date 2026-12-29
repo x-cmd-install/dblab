@@ -48,7 +48,7 @@ x install dblab
 
 ## 流行度
 
-- **Star**: 3,273 · **Fork**: 93 · **开放 issue**: 94 · **贡献者**: 20
+- **Star**: 3,272 · **Fork**: 93 · **开放 issue**: 94 · **贡献者**: 20
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install dblab
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 4 | 1 | 1 | 1 | 3 |
-| last60d | 2026-10-29 | 4 | 7 | 2 | 1 | 1 | 6 |
-| 90d | 2026-09-29 | 8 | 14 | 5 | 1 | 2 | 14 |
-| last180d | 2026-07-01 | 24 | 43 | 5 | 13 | 9 | 41 |
-| 360d | 2026-01-02 | 38 | 66 | 5 | 16 | 9 | 65 |
-| last720d | 2025-01-07 | 45 | 92 | 5 | 26 | 9 | 87 |
+| 30d | 2026-11-29 | 1 | 4 | 1 | 1 | 1 | 3 |
+| last60d | 2026-10-30 | 4 | 7 | 2 | 1 | 1 | 6 |
+| 90d | 2026-09-30 | 8 | 14 | 5 | 1 | 2 | 14 |
+| last180d | 2026-07-02 | 24 | 43 | 5 | 13 | 9 | 41 |
+| 360d | 2026-01-03 | 38 | 66 | 5 | 16 | 9 | 65 |
+| last720d | 2025-01-08 | 44 | 92 | 5 | 26 | 9 | 86 |
 
 ## Release 资产
 
@@ -76,6 +76,15 @@ x install dblab
 | [dblab_0.55.3_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_linux_arm64.tar.gz) | 11.8 MiB | `native/linux/arm64` |
 | [dblab_0.55.3_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_windows_amd64.tar.gz) | 12.6 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dblab) 上共有 **14** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.55.3` | ✅ latest |
+| Nix unstable | `0.55.3` | ✅ latest |
+
 ## 改进这些数据
 
 dblab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dblab` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -85,4 +94,4 @@ dblab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:55:12Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:22:30Z._
