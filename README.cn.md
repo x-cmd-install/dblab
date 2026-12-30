@@ -14,11 +14,11 @@ x install dblab
 
 ## 代码洞察
 
-合计: **10,007** 行代码（覆盖前 5 种语言、共 **50** 个文件）。
+合计: **10,208** 行代码（覆盖前 5 种语言、共 **51** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 9,738 | 660 | 1,467 | 44 |
+| Go | 9,939 | 664 | 1,497 | 45 |
 | Yaml | 124 | 0 | 8 | 3 |
 | Makefile | 121 | 36 | 36 | 1 |
 | Sh | 20 | 6 | 5 | 1 |
@@ -42,48 +42,39 @@ x install dblab
 
 ## 发布
 
-- **最新版本**: `v0.55.3` (2026-12-04)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v0.57.0` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 3,272 · **Fork**: 93 · **开放 issue**: 94 · **贡献者**: 20
+- **Star**: 3,272 · **Fork**: 95 · **开放 issue**: 94 · **贡献者**: 20
 
 ## 累计统计
 
-- **发布数**: 101 · **已合并 PR**: 278 · **开放 PR**: 5 · **已关闭 issue**: 85 · **开放 issue**: 9 · **提交数**: 513
+- **发布数**: 103 · **已合并 PR**: 281 · **开放 PR**: 5 · **已关闭 issue**: 87 · **开放 issue**: 7 · **提交数**: 516
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 4 | 1 | 1 | 1 | 3 |
-| last60d | 2026-10-30 | 4 | 7 | 2 | 1 | 1 | 6 |
-| 90d | 2026-09-30 | 8 | 14 | 5 | 1 | 2 | 14 |
-| last180d | 2026-07-02 | 24 | 43 | 5 | 13 | 9 | 41 |
-| 360d | 2026-01-03 | 38 | 66 | 5 | 16 | 9 | 65 |
-| last720d | 2025-01-08 | 44 | 92 | 5 | 26 | 9 | 86 |
+| 30d | 2026-11-30 | 3 | 6 | 2 | 2 | 0 | 6 |
+| last60d | 2026-10-31 | 6 | 9 | 2 | 2 | 0 | 9 |
+| 90d | 2026-10-01 | 10 | 16 | 5 | 3 | 0 | 17 |
+| last180d | 2026-07-03 | 26 | 46 | 5 | 15 | 7 | 44 |
+| 360d | 2026-01-04 | 40 | 69 | 5 | 18 | 7 | 68 |
+| last720d | 2025-01-09 | 46 | 95 | 5 | 28 | 7 | 89 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/danvergara/dblab/releases/download/v0.55.3/checksums.txt) | 494 B | `other` |
-| [dblab_0.55.3_darwin_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_darwin_amd64.tar.gz) | 12.6 MiB | `native/darwin/x64` |
-| [dblab_0.55.3_darwin_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_darwin_arm64.tar.gz) | 12.1 MiB | `native/darwin/arm64` |
-| [dblab_0.55.3_linux_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_linux_amd64.tar.gz) | 12.6 MiB | `native/linux/x64` |
-| [dblab_0.55.3_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_linux_arm64.tar.gz) | 11.8 MiB | `native/linux/arm64` |
-| [dblab_0.55.3_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.55.3/dblab_0.55.3_windows_amd64.tar.gz) | 12.6 MiB | `native/win/x64` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dblab) 上共有 **14** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.55.3` | ✅ latest |
-| Nix unstable | `0.55.3` | ✅ latest |
+| [checksums.txt](https://github.com/danvergara/dblab/releases/download/v0.57.0/checksums.txt) | 494 B | `other` |
+| [dblab_0.57.0_darwin_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_darwin_amd64.tar.gz) | 12.7 MiB | `native/darwin/x64` |
+| [dblab_0.57.0_darwin_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_darwin_arm64.tar.gz) | 12.2 MiB | `native/darwin/arm64` |
+| [dblab_0.57.0_linux_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_linux_amd64.tar.gz) | 12.7 MiB | `native/linux/x64` |
+| [dblab_0.57.0_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_linux_arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
+| [dblab_0.57.0_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_windows_amd64.tar.gz) | 12.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -94,4 +85,4 @@ dblab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:22:30Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:48:09Z._
