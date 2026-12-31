@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 494,
       "digest": "sha256:27b162428a711bc7a1a7892f9dd726dca72d3ea90943fcb985c4c3b92e9be19f",
-      "download_count": 4,
+      "download_count": 10,
       "created_at": "2026-12-30T05:25:28Z",
       "updated_at": "2026-12-30T05:25:28Z",
       "browser_download_url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 13285934,
       "digest": "sha256:3c4550fb0ff9fdd76997c13fe9a23ed6306e8a7c77ee5fb0abdc97a7f6342859",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-30T05:25:24Z",
       "updated_at": "2026-12-30T05:25:37Z",
       "browser_download_url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12758758,
       "digest": "sha256:d1fd0e444bbcb2e6071f346f923433603e23f12a4ec14a91e65360f76a21c1cd",
-      "download_count": 3,
+      "download_count": 22,
       "created_at": "2026-12-30T05:25:26Z",
       "updated_at": "2026-12-30T05:25:27Z",
       "browser_download_url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 13331095,
       "digest": "sha256:daff3331eb82489a424025ec565691f2dbc694b12a6f4246ff6bcf79a3ce683b",
-      "download_count": 4,
+      "download_count": 27,
       "created_at": "2026-12-30T05:25:24Z",
       "updated_at": "2026-12-30T05:26:05Z",
       "browser_download_url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12463756,
       "digest": "sha256:d65ac21876035d7af24ae94afd9503210098903af7b4a72d81ca3568519b8c1a",
-      "download_count": 4,
+      "download_count": 12,
       "created_at": "2026-12-30T05:25:24Z",
       "updated_at": "2026-12-30T05:25:30Z",
       "browser_download_url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 13339913,
       "digest": "sha256:72c459e97f49038278f75655a43a2fb08f6d8337e8559d972e7bcf361847b683",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-30T05:25:24Z",
       "updated_at": "2026-12-30T05:25:25Z",
       "browser_download_url": "https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_windows_amd64.tar.gz"
