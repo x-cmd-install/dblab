@@ -14,11 +14,11 @@ x install dblab
 
 ## Code insight
 
-Total: **10,208** lines of code across **51** files in the top 5 languages.
+Total: **10,446** lines of code across **53** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 9,939 | 664 | 1,497 | 45 |
+| Go | 10,177 | 675 | 1,531 | 47 |
 | Yaml | 124 | 0 | 8 | 3 |
 | Makefile | 121 | 36 | 36 | 1 |
 | Sh | 20 | 6 | 5 | 1 |
@@ -42,39 +42,48 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.57.0` (2026-12-30)
-- **Last commit**: 2026-12-30
+- **Latest**: `v0.57.1` (2027-01-01)
+- **Last commit**: 2027-01-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,272 · **Forks**: 95 · **Open issues**: 94 · **Contributors**: 20
+- **Stars**: 3,272 · **Forks**: 96 · **Open issues**: 94 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 281 · **Open PRs**: 6 · **Closed issues**: 87 · **Open issues**: 7 · **Commits**: 516
+- **Releases**: 104 · **Merged PRs**: 283 · **Open PRs**: 5 · **Closed issues**: 88 · **Open issues**: 6 · **Commits**: 518
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 5 | 3 | 1 | 0 | 6 |
-| last60d | 2026-11-02 | 6 | 8 | 3 | 2 | 0 | 9 |
-| 90d | 2026-10-03 | 10 | 16 | 6 | 3 | 0 | 17 |
-| last180d | 2026-07-05 | 25 | 45 | 6 | 15 | 7 | 44 |
-| 360d | 2026-01-06 | 40 | 69 | 6 | 18 | 7 | 68 |
-| last720d | 2025-01-11 | 46 | 95 | 6 | 28 | 7 | 89 |
+| 30d | 2026-12-03 | 4 | 6 | 2 | 1 | 0 | 8 |
+| last60d | 2026-11-03 | 7 | 10 | 2 | 2 | 0 | 11 |
+| 90d | 2026-10-04 | 11 | 18 | 5 | 3 | 0 | 19 |
+| last180d | 2026-07-06 | 26 | 47 | 5 | 16 | 6 | 46 |
+| 360d | 2026-01-07 | 41 | 71 | 5 | 19 | 6 | 70 |
+| last720d | 2025-01-12 | 47 | 97 | 5 | 29 | 6 | 91 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/danvergara/dblab/releases/download/v0.57.0/checksums.txt) | 494 B | `other` |
-| [dblab_0.57.0_darwin_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_darwin_amd64.tar.gz) | 12.7 MiB | `native/darwin/x64` |
-| [dblab_0.57.0_darwin_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_darwin_arm64.tar.gz) | 12.2 MiB | `native/darwin/arm64` |
-| [dblab_0.57.0_linux_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_linux_amd64.tar.gz) | 12.7 MiB | `native/linux/x64` |
-| [dblab_0.57.0_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_linux_arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
-| [dblab_0.57.0_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.0/dblab_0.57.0_windows_amd64.tar.gz) | 12.7 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/danvergara/dblab/releases/download/v0.57.1/checksums.txt) | 494 B | `other` |
+| [dblab_0.57.1_darwin_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.1/dblab_0.57.1_darwin_amd64.tar.gz) | 12.7 MiB | `native/darwin/x64` |
+| [dblab_0.57.1_darwin_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.1/dblab_0.57.1_darwin_arm64.tar.gz) | 12.2 MiB | `native/darwin/arm64` |
+| [dblab_0.57.1_linux_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.1/dblab_0.57.1_linux_amd64.tar.gz) | 12.7 MiB | `native/linux/x64` |
+| [dblab_0.57.1_linux_arm64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.1/dblab_0.57.1_linux_arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
+| [dblab_0.57.1_windows_amd64.tar.gz](https://github.com/danvergara/dblab/releases/download/v0.57.1/dblab_0.57.1_windows_amd64.tar.gz) | 12.7 MiB | `native/win/x64` |
+
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/dblab). **2** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.57.1` | ✅ latest |
+| Nix unstable | `0.57.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -85,4 +94,4 @@ Install metadata for dblab lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:13:11Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:43:48Z._
