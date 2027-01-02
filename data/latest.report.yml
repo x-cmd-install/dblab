@@ -2,97 +2,97 @@ about:
   description: "The database client every command line junkie deserves."
   license: MIT
   homepage: https://dblab.app
-  head: e676a14
+  head: ef587af
   archived: false
-  latestVersion: "v0.57.0"
-  latestRelease: "v0.57.0"
+  latestVersion: "v0.57.1"
+  latestRelease: "v0.57.1"
   latestPrerelease: "v0.21.0-rc2"
-  collectedAt: 2027-01-01T07:12:49Z
+  collectedAt: 2027-01-02T06:43:39Z
 timeline:
   created: 2021-03-30
-  lastCommit: 2026-12-30
-  lastVersion: 2026-12-30
-  lastRelease: 2026-12-30
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
   lastPrerelease: 2023-07-31
 popularity:
   star: 3272
   watcher: 12
-  fork: 95
-  release: 103
-  contributor: 20
-  pullRequest: 301
+  fork: 96
+  release: 104
+  contributor: 22
+  pullRequest: 302
   issue: 94
 language:
-  Go: 311336
+  Go: 318672
   Makefile: 7276
   Tape: 1160
   Shell: 930
-totalBytes: 320702
+totalBytes: 328038
 recent:
   last30d:
-    since: 2026-12-02
-    release: 3
-    mergedPR: 5
-    openPR: 3
+    since: 2026-12-03
+    release: 4
+    mergedPR: 6
+    openPR: 2
     closedIssue: 1
     openIssue: 0
-    commit: 6
+    commit: 8
   last60d:
-    since: 2026-11-02
-    release: 6
-    mergedPR: 8
-    openPR: 3
+    since: 2026-11-03
+    release: 7
+    mergedPR: 10
+    openPR: 2
     closedIssue: 2
     openIssue: 0
-    commit: 9
+    commit: 11
   last90d:
-    since: 2026-10-03
-    release: 10
-    mergedPR: 16
-    openPR: 6
+    since: 2026-10-04
+    release: 11
+    mergedPR: 18
+    openPR: 5
     closedIssue: 3
     openIssue: 0
-    commit: 17
+    commit: 19
   last180d:
-    since: 2026-07-05
-    release: 25
-    mergedPR: 45
-    openPR: 6
-    closedIssue: 15
-    openIssue: 7
-    commit: 44
+    since: 2026-07-06
+    release: 26
+    mergedPR: 47
+    openPR: 5
+    closedIssue: 16
+    openIssue: 6
+    commit: 46
   last360d:
-    since: 2026-01-06
-    release: 40
-    mergedPR: 69
-    openPR: 6
-    closedIssue: 18
-    openIssue: 7
-    commit: 68
+    since: 2026-01-07
+    release: 41
+    mergedPR: 71
+    openPR: 5
+    closedIssue: 19
+    openIssue: 6
+    commit: 70
   last720d:
-    since: 2025-01-11
-    release: 46
-    mergedPR: 95
-    openPR: 6
-    closedIssue: 28
-    openIssue: 7
-    commit: 89
+    since: 2025-01-12
+    release: 47
+    mergedPR: 97
+    openPR: 5
+    closedIssue: 29
+    openIssue: 6
+    commit: 91
 total:
-  release: 103
-  mergedPR: 281
-  openPR: 6
-  closedIssue: 87
-  openIssue: 7
-  commit: 516
+  release: 104
+  mergedPR: 283
+  openPR: 5
+  closedIssue: 88
+  openIssue: 6
+  commit: 518
 ---
 path: /home/runner/.x-repo/github.com/danvergara/dblab
-collectedAt: 2027-01-01T07:12:51Z
+collectedAt: 2027-01-02T06:43:41Z
 loc:
   Go:
-    code: 9939
-    comments: 664
-    blanks: 1497
-    files: 45
+    code: 10177
+    comments: 675
+    blanks: 1531
+    files: 47
   Yaml:
     code: 124
     comments: 0
@@ -115,14 +115,14 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1742
+    comments: 1746
     blanks: 648
     files: 12
 total:
-  code: 10384
-  comments: 2460
-  blanks: 2194
-  files: 63
+  code: 10622
+  comments: 2475
+  blanks: 2228
+  files: 65
 ---
 date: "2026-12-28"
 repo:
@@ -242,4 +242,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":503467813,"author":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOFQiCds4eAk8l","tag_name":"v0.57.0","target_commitish":"main","name":"v0.57.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T05:18:20Z","updated_at":"2026-12-30T05:26:06Z","published_at":"2026-12-30T05:26:06Z","assets":[{"id":969618533,"node_id":"RA_kwDOFQiCds45yzRl","name":"checksums.txt","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":494,"digest":"sha256:27b162428a711bc7a1a7892f9dd726dca72d3ea90943fcb985c4c3b92e9be19f","download_count":12,"created_at":"2026-12-30T05:25:28Z","updated_at":"2026-12-30T05:25:28Z"},{"id":969618282,"node_id":"RA_kwDOFQiCds45yzNq","name":"dblab_0.57.0_darwin_amd64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13285934,"digest":"sha256:3c4550fb0ff9fdd76997c13fe9a23ed6306e8a7c77ee5fb0abdc97a7f6342859","download_count":12,"created_at":"2026-12-30T05:25:24Z","updated_at":"2026-12-30T05:25:37Z"},{"id":969618388,"node_id":"RA_kwDOFQiCds45yzPU","name":"dblab_0.57.0_darwin_arm64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":12758758,"digest":"sha256:d1fd0e444bbcb2e6071f346f923433603e23f12a4ec14a91e65360f76a21c1cd","download_count":31,"created_at":"2026-12-30T05:25:26Z","updated_at":"2026-12-30T05:25:27Z"},{"id":969618271,"node_id":"RA_kwDOFQiCds45yzNf","name":"dblab_0.57.0_linux_amd64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13331095,"digest":"sha256:daff3331eb82489a424025ec565691f2dbc694b12a6f4246ff6bcf79a3ce683b","download_count":46,"created_at":"2026-12-30T05:25:24Z","updated_at":"2026-12-30T05:26:05Z"},{"id":969618280,"node_id":"RA_kwDOFQiCds45yzNo","name":"dblab_0.57.0_linux_arm64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":12463756,"digest":"sha256:d65ac21876035d7af24ae94afd9503210098903af7b4a72d81ca3568519b8c1a","download_count":17,"created_at":"2026-12-30T05:25:24Z","updated_at":"2026-12-30T05:25:30Z"},{"id":969618281,"node_id":"RA_kwDOFQiCds45yzNp","name":"dblab_0.57.0_windows_amd64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13339913,"digest":"sha256:72c459e97f49038278f75655a43a2fb08f6d8337e8559d972e7bcf361847b683","download_count":14,"created_at":"2026-12-30T05:25:24Z","updated_at":"2026-12-30T05:25:25Z"}],"body":"## Changelog\n* 79cd65ceaa7e8f3549f63c98fc80b5b9034c270f add icon customization for database, schema, table and view (#383)\n* 9572dc083e28e3a5ef47770bebde87aa63fbf551 move read-only enforcement to the connection initialization (#390)\n\n"}
+{"id":506992467,"author":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOFQiCds4eOBdT","tag_name":"v0.57.1","target_commitish":"main","name":"v0.57.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T18:02:10Z","updated_at":"2027-01-01T22:51:49Z","published_at":"2027-01-01T22:51:49Z","assets":[{"id":986323322,"node_id":"RA_kwDOFQiCds46yhl6","name":"checksums.txt","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":494,"digest":"sha256:62a97909603fef895161339eeb116568e0aafc7b5e18fb6057eb70c8c1e9cb4b","download_count":7,"created_at":"2027-01-01T22:51:36Z","updated_at":"2027-01-01T22:51:36Z"},{"id":986323307,"node_id":"RA_kwDOFQiCds46yhlr","name":"dblab_0.57.1_darwin_amd64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13285723,"digest":"sha256:74ea0ff559da1bbe6855e0a1a750bdaa212611487a2eee83c57bb3519e26c2f7","download_count":4,"created_at":"2027-01-01T22:51:36Z","updated_at":"2027-01-01T22:51:48Z"},{"id":986323212,"node_id":"RA_kwDOFQiCds46yhkM","name":"dblab_0.57.1_darwin_arm64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":12758982,"digest":"sha256:aba55ab3ee4d4069ac651ca46b0b72b02b3ef9c8af9f63af86212f67824ebb0a","download_count":6,"created_at":"2027-01-01T22:51:34Z","updated_at":"2027-01-01T22:51:35Z"},{"id":986323215,"node_id":"RA_kwDOFQiCds46yhkP","name":"dblab_0.57.1_linux_amd64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13330825,"digest":"sha256:de0423012cc6273f71e56db46840d7baf59f63738733d6510fb8de1be9f9af1c","download_count":18,"created_at":"2027-01-01T22:51:34Z","updated_at":"2027-01-01T22:51:36Z"},{"id":986323204,"node_id":"RA_kwDOFQiCds46yhkE","name":"dblab_0.57.1_linux_arm64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":12463787,"digest":"sha256:22c9412bcc6f53e05512452588c7ffada9e7661e000078d9592c7810d6e4cb44","download_count":7,"created_at":"2027-01-01T22:51:34Z","updated_at":"2027-01-01T22:51:35Z"},{"id":986323207,"node_id":"RA_kwDOFQiCds46yhkH","name":"dblab_0.57.1_windows_amd64.tar.gz","label":"","uploader":{"login":"danvergara","id":12239167,"node_id":"MDQ6VXNlcjEyMjM5MTY3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":13339900,"digest":"sha256:cf913906d4cf103898d7a8f236c459639dd72547d018fe084d509631561735d3","download_count":7,"created_at":"2027-01-01T22:51:34Z","updated_at":"2027-01-01T22:51:37Z"}],"body":"## Changelog\n* e676a141fe3875eb461bb6b03b3dcac6893a7d64 docs(README): add terminal index badge (#395)\n* 9906783c941e1fad813fe84a956a4aa83544dccf fix(sqlserver): make --timeout reach the driver as 'connection timeout' (#398)\n\n"}

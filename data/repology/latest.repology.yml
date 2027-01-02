@@ -1,10 +1,14 @@
-- repo: homebrew
+- repo: nix_stable_25_11
   srcname: dblab
   visiblename: dblab
-  version: 0.55.3
+  version: 0.34.2
   origversion: null
-  status: newest
-  summary: Database client every command-line junkie deserves
+  status: outdated
+  summary: Database client every command line junkie deserves
+  maintainers:
+    - 7rat13@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: dblab
   binname: dblab
@@ -21,8 +25,8 @@
   srcname: dblab-bin
   binname: dblab-bin
   visiblename: dblab-bin
-  version: 0.55.3
-  origversion: 0.55.3-1
+  version: 0.57.1
+  origversion: 0.57.1-1
   status: newest
   summary: Interactive client for PostgreSQL, MySQL, SQLite3, Oracle and SQL Server
   maintainers:
@@ -30,6 +34,13 @@
     - dominiquini@aur
   licenses:
     - MIT
+- repo: homebrew
+  srcname: dblab
+  visiblename: dblab
+  version: 0.57.1
+  origversion: null
+  status: newest
+  summary: Database client every command-line junkie deserves
 - repo: homebrew
   srcname: dblab
   visiblename: dblab
@@ -43,7 +54,7 @@
   visiblename: dblab
   version: 0.55.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Interactive client for PostgreSQL and MySQL
   maintainers:
     - herbygillot@github
@@ -84,17 +95,6 @@
     - 7rat13@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: dblab
-  visiblename: dblab
-  version: 0.34.2
-  origversion: null
-  status: outdated
-  summary: Database client every command line junkie deserves
-  maintainers:
-    - 7rat13@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: dblab
   visiblename: dblab
@@ -120,9 +120,9 @@
 - repo: nix_unstable
   srcname: dblab
   visiblename: dblab
-  version: 0.55.3
+  version: 0.57.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Database client every command line junkie deserves
   maintainers:
     - iamanaws@httpd.dev
@@ -144,9 +144,9 @@
   srcname: dblab-bin
   binname: dblab-bin
   visiblename: dblab-bin
-  version: 0.55.3
-  origversion: 0.55.3-1
-  status: newest
+  version: 0.57.0
+  origversion: 0.57.0-1
+  status: outdated
   summary: Interactive client for PostgreSQL, MySQL, SQLite3, Oracle and SQL Server
   maintainers:
     - nicknb@aur
